@@ -1,0 +1,64 @@
+.boldfont{
+  font-weight: Bold;
+  font-size: large
+}
+
+.links{
+  font-style: italic;
+  color: #ffffff;
+  float: right;
+  padding-right:20px;
+}
+
+a{
+  color: #afafaf
+}
+
+body{
+  background-color: #e0e0e0
+}
+/*
+At least four style definitions (it is possible you will have many more than four styles)
+Styles that specify font color
+Styles that specify font family*/
+
+title{
+  font: bold;
+  font-size: xx-large;
+  color: #ff2323;
+}
+
+.Footer{
+  font-size: xx-small;
+  font-family: Arial, Helvetica, sans-serif;
+  color: gray;
+  bottom: 5px;
+  height: 30px;
+  padding-top: 10px;
+  
+}
+
+.CenteredHeading {
+  font-size: larger;
+  color: black;
+  text-align: center
+}
+
+.HeadSection {
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  height: 350px;
+  background-image: url('../assets/img/BallroomBackground.jpeg');
+  color: white;
+}
+
+.mainbody{
+  top: 10000px;
+  left: 5px;
+  right: 5px;
+  
+}
+
+
+
